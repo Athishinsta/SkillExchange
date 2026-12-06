@@ -1,0 +1,113 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Poppins', sans-serif;
+}
+
+body {
+	background: #f5f7fa;
+}
+
+/*==========================
+NAVBAR
+==========================*/
+.navbar {
+	padding: 12px 0;
+}
+
+.navbar-brand {
+	font-size: 28px;
+	font-weight: bold;
+}
+
+.navbar-brand i {
+	color: #0d6efd;
+}
+
+.navbar .nav-link {
+	margin-left: 10px;
+	font-weight: 500;
+	transition: .3s;
+}
+
+.navbar .nav-link:hover {
+	color: #0d6efd !important;
+}
+
+/*==========================
+REQUEST SECTION
+==========================*/
+.request-section {
+	padding: 70px 0;
+}
+
+.request-card {
+	background: #fff;
+	padding: 40px;
+	border-radius: 20px;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, .12);
+}
+
+.request-card h2 {
+	font-weight: bold;
+	color: #0d6efd;
+}
+
+.request-card .form-label {
+	font-weight: 600;
+	margin-bottom: 8px;
+}
+
+.request-card .form-control, .request-card .form-select {
+	height: 50px;
+	border-radius: 10px;
+	margin-bottom: 20px;
+}
+
+.request-card textarea.form-control {
+	height: 150px;
+	resize: none;
+}
+
+.request-card .btn {
+	height: 50px;
+	border-radius: 30px;
+	font-size: 17px;
+	font-weight: 600;
+}
+
+/*==========================
+FOOTER
+==========================*/
+footer {
+	margin-top: 60px;
+}
+
+footer p {
+	margin: 0;
+}
+
+/*==========================
+RESPONSIVE
+==========================*/
+@media ( max-width :768px) {
+	.request-card {
+		padding: 25px;
+	}
+	.request-card h2 {
+		font-size: 28px;
+	}
+}
+
+@media ( max-width :576px) {
+	.navbar-brand {
+		font-size: 24px;
+	}
+	.request-card {
+		padding: 20px;
+	}
+	.request-card h2 {
+		font-size: 24px;
+	}
+}

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search Skills | SkillBridge</title>
+<link
+	href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+	rel="stylesheet">
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<link rel="stylesheet" href="css/search.css">
+</head>
+
+<body>
+	<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+		<div class="container">
+			<a class="navbar-brand fw-bold" href="dashboard.html"> <i
+				class="fa-solid fa-handshake-angle"></i> SkillBridge
+			</a>
+			<button class="navbar-toggler" type="button"
+				data-bs-toggle="collapse" data-bs-target="#menu">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+			<div class="collapse navbar-collapse" id="menu">
+				<ul class="navbar-nav ms-auto">
+					<li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a>
+					</li>
+					<li class="nav-item"><a class="nav-link" href="addSkill.html">Add
+							Skill</a></li>
+					<li class="nav-item"><a class="nav-link"
+						href="mySkill">My Skills</a></li>
+					<li class="nav-item"><a class="nav-link active"
+						href="search.html">Search Skills</a></li>
+					<li class="nav-item"><a class="nav-link"
+						href="myRequest">Requests</a></li>
+					<li class="nav-item"><a class="nav-link text-danger"
+						href="logout">Logout</a></li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+
+	<section class="search-section">
+		<div class="container">
+			<div class="row justify-content-center">
+				<div class="col-lg-8">
+					<div class="search-card">
+						<h2 class="text-center mb-4">Search Skills</h2>
+						<p class="text-center text-muted mb-4">Search by Skill Name,
+							Category or City</p>
+						<form action="searchSkill" method="get">
+							<div class="input-group">
+								<input type="text" class="form-control" name="keyword"
+									placeholder="Enter Skill, Category or City" required>
+								<button class="btn btn-primary" type="submit">
+									<i class="fa-solid fa-magnifying-glass"></i> Search
+								</button>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="container my-5">
+		<h3 class="text-center mb-4">Popular Searches</h3>
+		<div class="row g-4">
+			<div class="col-md-3">
+				<div class="popular-card">
+					<i class="fa-brands fa-java"></i>
+					<h5>Java</h5>
+				</div>
+			</div>
+			<div class="col-md-3">
+				<div class="popular-card">
+					<i class="fa-brands fa-html5"></i>
+					<h5>HTML & CSS</h5>
+				</div>
+			</div>
+			<div class="col-md-3">
+				<div class="popular-card">
+					<i class="fa-solid fa-database"></i>
+					<h5>MySQL</h5>
+				</div>
+			</div>
+			<div class="col-md-3">
+				<div class="popular-card">
+					<i class="fa-solid fa-paintbrush"></i>
+					<h5>Photoshop</h5>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<footer class="bg-dark text-light text-center py-3">
+		<p class="mb-0">© 2026 SkillBridge | Learn Skills • Teach Skills •
+			Grow Together</p>
+	</footer>
+
+	<script
+		src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
